@@ -1,4 +1,4 @@
- # classd package
+# classd package
 
 # Installation and use
 
